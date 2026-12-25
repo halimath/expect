@@ -1,5 +1,5 @@
 # expect
-** THIS REPO HAS BEEN ARCHIVED. DEVELOPMENT CONTINUES ON https://codeberg.org/halimath/expect**
+**THIS REPO HAS BEEN ARCHIVED. DEVELOPMENT CONTINUES ON https://codeberg.org/halimath/expect**
 
 ![CI Status][ci-img-url] 
 [![Go Report Card][go-report-card-img-url]][go-report-card-url] 
